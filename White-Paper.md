@@ -137,7 +137,7 @@ clicking on the ads and offers AI predictive AI analysis to advertisers. Creatin
 2.	The Users wins by clicking on the ads they get paid.
 3.	The Advertisers win by getting more out of the platform with more clicks, conversion
 and trackability for their ads.
-4.	The ARKeth team wins by inventing such a innovative technology.
+4.	The ARKeth team wins by inventing such a cool innovative technology.
 5.	 The Community of Investors win as they trade the token for value.
 
 # 5	Blockchain Ecosystem
@@ -158,7 +158,7 @@ can initiate a transaction in 4 ways after creating a ARKeth wallet.
 2.	Visiting a social site and clicking an ad creates a contract from the Advertiser to the user's
 wallet.
 3.	Watching a video add to completion creates a contract from the Advertiser to the user's wallet.
-4.	Buy and ad through the ARK platform to place on a Social media site. Contract are create to pay
+4.	Buy and ad through the ARK platform to place on a Social media site. Contract are created to pay
 the social platform and the users.
 
 # 7	History of ICO's 
@@ -168,7 +168,7 @@ the social platform and the users.
 and quick aggressive profits. Some were the real thing, most were not. It was at this time that the
 ARKeth team started looking for a solution to create an ad platform that pays users back.
 * Welcome to the platform that has the synergy to be successful. With developers & partners joining every day and markets
-responding to these trends, including AI and Blockchain technology faster than ever before in history.
+responding to these trends, including Blockchain and AI technology faster than ever before in history.
 * In 2018 start the journey with us.
 
 # 8	How ARKeth Tokens Work
