@@ -119,7 +119,7 @@ watching the ads in videos and trading the ARK tokens for value.
 
 The main differentiation of the ARKeth platform is it pays the community of users back for enduring
 video ads and banner ads in social platforms. ARKeth also creates a new gaming platform on the Ethereum railes
-to turn advertising campaigns into feverish social click games allowing advertises to make random or
+to turn advertising campaigns into feverish social click games allowing advertises to make a selection random or
 selecting the Nth user clicking on the ad for higher payouts.
 
 The AI system along with the Blockchain tracks the click usage data anonymously to predict ad trends for
