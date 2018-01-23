@@ -1,4 +1,4 @@
-## The Next-Generation Ad Platform Decentralized Application
+## The Next-Generation Social Ad Platform and Decentralized Application
 ## ARKeth TOKEN PROJECT
 
 ### Social Advertising Democratized & Globally Monetized
@@ -157,15 +157,15 @@ wallet.
 4.	Buy and ad through the ARK platform to place on a Social media site. Contract are create to pay
 the social platform and the users.
 
-# 7	History of ICO's Process
+# 7	History of ICO's 
 ## 7.1	ICO History Overview
-In 2017 - The era of the ICO's began.
-Millions of dollars have been invested into projects with the promise of new disruptive technologies,
+*In 2017 - The era of the ICO's began.
+*Millions of dollars have been invested into projects with the promise of new disruptive technologies,
 and quick aggressive profits. Some were the real thing, most were not. It was at this time that the
 ARKeth team started looking for a solution to create an ad platform that pays users back.
-Welcome to the platform that has the synergy to win. With partners joining every day and markets
+*Welcome to the platform that has the synergy to be successful. With developers & partners joining every day and markets
 responding to these trends, including AI and Blockchain technology faster than ever before in history.
-In 2018 start the journey with us.
+*In 2018 start the journey with us.
 
 # 8	How ARKeth Tokens Work
 ## 8.1	ARKTokens in the System
@@ -191,8 +191,8 @@ analysis to advertises.
 For the first time ever, ARKeth token holders will be able to trade advertising to value and git
 something back for clicking on ads.
 
-# 11 Payment Term
-## 11.1	Payment Term
+# 11 Payment Terms
+## 11.1	Payment Terms
 ARK tokens will be available for purchase on pre-sale starting on March 1st, 2018 and during the Token
 Launch from May 1st, 2018. There will be subsequent token batches.
 ARK Tokens can be acquired with BTC, ETH, LTC or fiat currencies via the following website:
