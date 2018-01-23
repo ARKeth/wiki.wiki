@@ -265,13 +265,13 @@ wallet, donate their earning to a specific pool or not except the payment.
 </pre>
 
 # 14 Uncertainty Provision
-The ARK Smart Contract does not guarantee the following:
+## The ARK Smart Contract does not guarantee the following:
 User validity. Details: an Ethereum address with positive token balance may not correspond to any
 actual user or a private key, as it can be a result of a mistake. Tokens transferred to such users will likely
 be lost.
-Zero Ether balance. Details: the contract prohibits most, but not all means by which Ether could be sent
+## Zero Ether balance. Details: the contract prohibits most, but not all means by which Ether could be sent
 to it by users who are not contract owners.
-Complete registry. Details: The contract does not provide a list of all token holders. Such a list can be
+## Complete registry. Details: The contract does not provide a list of all token holders. Such a list can be
 obtained by exploring the contract storage using Blockchain Explorers.
 
 # 15 Road Map
