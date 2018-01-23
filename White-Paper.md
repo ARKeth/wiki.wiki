@@ -332,13 +332,13 @@ innovative deployment and message Queues modeless emerge on the Ethereum platfor
 CTO this team has attracted partnerships with Google and Facebook and over 10000 early
 adopters. ARKeth also has strong leadership in marketing with the latest hiring of ARKeth
 Marketing managing director.
-Vision - ARKeth to be the premier leader in socialized advertising.
-Motto -  Social Advertising Democratized.
+* Vision - ARKeth to be the premier leader in socialized advertising.
+* Motto -  Social Advertising Democratized.
 * ARKeth Exciting new technologies for the future.
-* Gaming theory models for Advertisers.
-* ARKeth Token Investment platform on Binance and other exchanges.
-* AI Deep Leering analyzing click data and doing predictive analysis for advertising.
-* Video ads on online video platform such as Netflicks and Hulu.
+:Gaming theory models for Advertisers.
+:ARKeth Token Investment platform on Binance and other exchanges.
+:AI Deep Leering analyzing click data and doing predictive analysis for advertising.
+:Video ads on online video platform such as Netflicks and Hulu.
 * Scope -The main differentiators of the ARKeth platform is to pay the community of users back
 for enduring video ads and ads in social platforms. Create a new gaming platform to turn ad
 comping's into feverish games allowing advertises to make random or the n*th user clicking on
