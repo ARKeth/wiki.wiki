@@ -1,4 +1,4 @@
-## A Next-Generation Ad Platform Decentralized Application Platform
+## The Next-Generation Ad Platform Decentralized Application
 ## ARKeth TOKEN PROJECT
 
 ### Social Advertising Democratized & Globally Monetized
