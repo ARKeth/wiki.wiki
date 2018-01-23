@@ -349,7 +349,7 @@ such as radio and analog hdtv.
 # 19 Notes and Further Reading
 
 ## Notes
-1. As Ethereum is a developing more capability as a platform one day it will have , 
+1. As Ethereum matures and develops more capability as a platform one day it will be a robust enough environment that can be thought of as Serverless or cloud computing environment. Currently its a the start of the journey.
 
 ## Further Reading
 1. [Ethereum White Paper](https://github.com/ethereum/wiki/wiki).
