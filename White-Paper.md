@@ -186,7 +186,7 @@ Insert Image
 
 # 10 Token Pricing At ICO
 ## 10.1	Pricing Overview
-ARK Tokens will be priced at $0.01 each. Discounts will be applied towards the purchase of presale
+ARK Tokens will be priced at $0.05 each. Discounts will be applied towards the purchase of presale
 ARKeth Tokens on the ARKethToken.com platform (ETH, BTC, and BCH will be the first ones
 available).
 The ARKeth Platform and Token (ARK) will be a state of the art advertising platform that pays users
