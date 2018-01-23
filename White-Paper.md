@@ -224,8 +224,6 @@ Is a state of the art cloud based advertising platform that pays users ARK Token
 clicks and provides bleeding edge AI deep machine learning to do predictive ad analysis for the
 advertiser.
 
-
-
 # 13 Token Safeguards And Characteristics
 ## 13.1	ARKeth Safeguards and Characteristics
 Token Safeguards and Characteristics
