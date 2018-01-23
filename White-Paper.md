@@ -7,9 +7,7 @@
 [ARKeth web site](https://www.ARketh.Com).
 
 
-ARKeth TOKEN LAUNCH PAPER
-By
-Jose F. Sosa
+ARKeth TOKEN PAPER
 
 
 January 17, 2018
@@ -55,10 +53,7 @@ Contents
     17.1 Risk Factors
 18. ARKeth Valuation
     18.1 ARKeth Valuation
-19. Team Members
-    19.1 Team members
-20. Advisors
-    20.1 Advisors
+19. Notes and Further Reading
 </Pre>
 
 # 1. About This Document
@@ -351,19 +346,12 @@ platform can be part of as society moves from traditional advertising to paying 
 interact with ads. This include mobile phone markets and integration with other analog platform
 such as radio and analog hdtv.
 
-# 19Team Members
+# 19 Notes and Further Reading
 
-Jose F Sosa
-Founder CEO
+###Notes
+1. As Ethereum is a developing more capability as a platform one day it will have , 
 
-Victor Sosa
-Founder CTO
+###Further Reading
+1. [Ethereum White Paper](https://github.com/ethereum/wiki/wiki).
 
-# 20 Advisors
-
-Gary Wilson
-Seattle based Front End Guru
-
-
-Copyright (c) 2018 ARKeth Inc. All Rights Reserved www.ARKethToken.com  | www.ARKeth.com
 
