@@ -112,15 +112,19 @@ Steel Remains book written by Richard K. Morgan. In addition, we click on web ad
 video ads on large social platforms and we're not getting anything in return for it. Software Architect
 and Artist Jose F. Sosa designed the platform that will be the premier social ad platform that pays users
 for clicking on ads as well as paying the hosting companies for the ad space.
+
 The platform will use Blockchain, AI and Cryptocurrency to place ads on social platforms and pay
-participants a small amount of token in ARKeth cryptocurrency for participating in clicking the ads or
+participants a small amount of token in ARKeth Cryptocurrency for participating in clicking the ads or
 watching the ads in videos and trading the ARK tokens for value.
-The main differentiators of the ARKeth platform is it pays the community of users back for enduring
-video ads and ads in social platforms. ARKeth also creates a new gaming platform on the Ethereum rales
+
+The main differentiation of the ARKeth platform is it pays the community of users back for enduring
+video ads and banner ads in social platforms. ARKeth also creates a new gaming platform on the Ethereum railes
 to turn advertising campaigns into feverish social click games allowing advertises to make random or
 selecting the Nth user clicking on the ad for higher payouts.
-The AI system along with the blockchain tracks the click usage data anonymously to predict ad trends for
-the advertisers
+
+The AI system along with the Blockchain tracks the click usage data anonymously to predict ad trends for
+the advertisers.
+
 In addition, future markets that can become available include video platform such as Netflicks and Hulu.
 Radio and analog markets can also be part of this trend when the technology becomes available.
 
