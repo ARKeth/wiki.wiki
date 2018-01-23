@@ -1,6 +1,7 @@
-ARKeth TOKEN PROJECT
-Social Advertising Democratized &
-Globally Monetized
+## A Next-Generation Ad Platform Decentralized Application Platform
+## ARKeth TOKEN PROJECT
+
+### Social Advertising Democratized & Globally Monetized
 
 
 [ARKeth web site](https://www.ARketh.Com).
