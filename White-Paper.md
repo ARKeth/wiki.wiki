@@ -159,13 +159,13 @@ the social platform and the users.
 
 # 7	History of ICO's 
 ## 7.1	ICO History Overview
-*In 2017 - The era of the ICO's began.
-*Millions of dollars have been invested into projects with the promise of new disruptive technologies,
+* In 2017 - The era of the ICO's began.
+* Millions of dollars have been invested into projects with the promise of new disruptive technologies,
 and quick aggressive profits. Some were the real thing, most were not. It was at this time that the
 ARKeth team started looking for a solution to create an ad platform that pays users back.
-*Welcome to the platform that has the synergy to be successful. With developers & partners joining every day and markets
+* Welcome to the platform that has the synergy to be successful. With developers & partners joining every day and markets
 responding to these trends, including AI and Blockchain technology faster than ever before in history.
-*In 2018 start the journey with us.
+* In 2018 start the journey with us.
 
 # 8	How ARKeth Tokens Work
 ## 8.1	ARKTokens in the System
@@ -348,10 +348,10 @@ such as radio and analog hdtv.
 
 # 19 Notes and Further Reading
 
-###Notes
+## Notes
 1. As Ethereum is a developing more capability as a platform one day it will have , 
 
-###Further Reading
+## Further Reading
 1. [Ethereum White Paper](https://github.com/ethereum/wiki/wiki).
 
 
