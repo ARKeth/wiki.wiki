@@ -70,7 +70,7 @@ this project.
 
 # 2. Legal Disclaimer
 ## 2.1	Disclaimer
-The purpose of this presentation is to present the ARKeth token to potential token holders in connection
+The purpose of this document is to present the ARKeth project & token technology to potential token holders in connection
 with the forthcoming proposed ICO. The information set forth below may not be exhaustive and does
 not imply any elements of a contractual relationship. Its sole purpose is to provide relevant and
 reasonable information to potential token holders and stake holder in order for them to determine
@@ -105,7 +105,7 @@ In the event of any conflicts or inconsistencies between such translations and c
 official English language White Paper, the provisions of this English language original document shall
 prevail.
 
-# 3	ARKeth Token & Platform Project Summery
+# 3 ARKeth Token & Platform Project Summery
 ## 3.1	Overview of the ARKeth Token & Platform Project
 The ARKeth Project name came into existence from the inspiration of a great sci-fi hero character in The
 Steel Remains book written by Richard K. Morgan. In addition, we click on web ads and must watch
@@ -128,7 +128,7 @@ the advertisers.
 In addition, future markets that can become available include video platform such as Netflicks and Hulu.
 Radio and analog markets can also be part of this trend when the technology becomes available.
 
-# 4	What is the ARketh TOKEN
+# 4 What is the ARketh TOKEN
 ## 4.1	The ARKeth Token
 The ARKeth token is a cryptocurrency that runs on the Ethereum rails and an Ad systems pays both the
 advertising platforms such as Google and Facebook with two key differences it also pays the users
