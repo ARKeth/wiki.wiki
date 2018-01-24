@@ -197,11 +197,9 @@ something back for clicking on ads.
 
 # 11 Payment Terms
 ## 11.1	Payment Terms
-ARK tokens will be available for purchase on pre-sale starting on March 1st, 2018 and during the Token
-Launch from May 1st, 2018. There will be subsequent token batches.
-ARK Tokens can be acquired with BTC, ETH, LTC or fiat currencies via the following website:
-https://arkethtoken.com/. Transfers can be made from any BTC, ETH or LTC wallet and wire information
-will also be provided.
+ARK tokens will be available for purchase on pre-sale starting on May 1st, 2018 and during the Token
+Launch from May 15st, 2018. There will be subsequent token batches. ARKeth Tokens can be acquired with BTC, ETH, LTC or fiat currencies via the following website: https://arkethtoken.com/. Transfers can be made from any BTC, ETH or LTC wallet and wire information will also be provided.
+
 Funds are credited to the participants account at https://arkethtoken.com/ where they will be
 converted into tokens at the respective token issue dates. The minimum Token Launch entry threshold
 is 1000. https://arkethtoken.com/ accounts will be accessible several days before the start of the Token
