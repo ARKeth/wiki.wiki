@@ -37,8 +37,8 @@ Contents
     9.1 Architecture HLSD Overview
 10. Token Pricing At ICO
     10.1 Pricing Overview
-11. Payment Term
-    11.1 Payment Term
+11. Payment Terms
+    11.1 Payment Terms overview
 12. Token Launch Platform
     12.1 Token Launch Platform
 13. Token Safeguards And Characteristics
@@ -133,14 +133,14 @@ Radio and analog markets can also be part of this trend when the technology beco
 The ARKeth token is a cryptocurrency that runs on the Ethereum rails and an Ad systems pays both the
 advertising platforms such as Google and Facebook with two key differences it also pays the users
 clicking on the ads and offers AI predictive AI analysis to advertisers. Creating a Win 5X situation for all.
-1.	The Platform Owners win by hosting the ads and getting paid.
-2.	The Users wins by clicking on the ads they get paid.
-3.	The Advertisers win by getting more out of the platform with more clicks, conversion
-and trackability for their ads.
-4.	The ARKeth team wins by inventing such a cool innovative technology.
-5.	 The Community of Investors win as they trade the token for value.
+1. The Platform Owners win by hosting the ads and getting paid.
+2. The Users wins by clicking on the ads they get paid.
+3. The Advertisers win by getting more out of the platform with more clicks, conversion
+and track-ability for their ads.
+4. The ARKeth team wins by inventing such a cool innovative technology.
+5. The Community of Investors win as they trade the token for value.
 
-# 5	Blockchain Ecosystem
+# 5 Blockchain Ecosystem
 ## 5.1 Ecosystem overview
 Credit card encryption chips fundamentally altered our perceptions of financial security-and according
 to the MIT Enterprise Forum, blockchain technology has the potential to do the same. From funding and
@@ -149,19 +149,19 @@ Blackchin is an innovation & disruptive technology led by innovators, thought le
 business luminaries. The next frontier of Finance, Currencies, Distributed application, Trading platforms,
 culture and art will be disturbed by the Blockchain technology.
 
-# 6	ARkethbTransaction Process
+# 6 ARketh Transaction Process
 ## 6.1 Transaction Process Overview
 
 The ARketh transaction Process works by using smart contract to exchange value. A user of the platform
 can initiate a transaction in 4 ways after creating a ARKeth wallet.
-1.	Investing through exchanges such as Binance normal Binance transaction apply.
-2.	Visiting a social site and clicking an ad creates a contract from the Advertiser to the user's
+1. Investing through exchanges such as Binance normal Binance transaction apply.
+2. Visiting a social site and clicking an ad creates a contract from the Advertiser to the user's
 wallet.
-3.	Watching a video add to completion creates a contract from the Advertiser to the user's wallet.
-4.	Buy and ad through the ARK platform to place on a Social media site. Contract are created to pay
+3. Watching a video add to completion creates a contract from the Advertiser to the user's wallet.
+4. Buy and ad through the ARK platform to place on a Social media site. Contract are created to pay
 the social platform and the users.
 
-# 7	History of ICO's 
+# 7 History of ICO's 
 ## 7.1	ICO History Overview
 * In 2017 - The era of the ICO's began.
 * Millions of dollars have been invested into projects with the promise of new disruptive technologies,
@@ -171,16 +171,16 @@ ARKeth team started looking for a solution to create an ad platform that pays us
 responding to these trends, including Blockchain and AI technology faster than ever before in history.
 * In 2018 start the journey with us.
 
-# 8	How ARKeth Tokens Work
+# 8 How ARKeth Tokens Work
 ## 8.1	ARKTokens in the System
 How ARKeth Tokens Works in 4 ways after creating a ARKeth wallet.
-1.	Investing through exchanges such as Binance normal Binance transaction apply.
-2.	Buy and ad through the ARK platform to place on a Social media site.
-3.	Visiting a social site and clicking an ad creates a contract from the Advertiser to the user's
+1. Investing through exchanges such as Binance normal Binance transaction apply.
+2. Buy and ad through the ARK platform to place on a Social media site.
+3. Visiting a social site and clicking an ad creates a contract from the Advertiser to the user's
 wallet.
-4.	Watching a video add to completion creates a contract from the Advertiser to the user's wallet.
+4. Watching a video add to completion creates a contract from the Advertiser to the user's wallet.
 
-# 9	ARKeth Token Architecture
+# 9 ARKeth Token Architecture
 ## 9.1	Architecture HLSD Overview
 Insert Image
 
@@ -218,49 +218,45 @@ ARKeth Pre-Sale Platform
 The ARKeth Token Launch will be conducted through the https://www.ARKethToken.com/ platform. All
 payments for ARK tokens will be collected by the same platform. Upon the completion of the Token
 Launch / ICO, ARKeth will issue and distribute its initial batch of ARK tokens, with subsequent batch
-issues to follow upon the completion of their respective available dates.
-the ARKeth Platform (ARK)
-Is a state of the art cloud based advertising platform that pays users ARK Token in cryptocurrency for
-clicks and provides bleeding edge AI deep machine learning to do predictive ad analysis for the
-advertiser.
+issues to follow upon the completion of their respective available dates. The ARKeth Platform (ARK) is a state of the art cloud based advertising platform that pays users ARK Token in Cryptocurrency for clicks and provides bleeding edge AI deep machine learning to do predictive ad analysis for the advertiser.
 
 # 13 Token Safeguards And Characteristics
 ## 13.1	ARKeth Safeguards and Characteristics
 Token Safeguards and Characteristics
-ARKeth is an Ethereum token. It complies with ERC-20 - a de-facto standard and widely used token API.
-using ARK Smart Contract guarantees:
+ARKeth is an Ethereum token. It complies with ERC-20 - the de-facto standard and widely used token API.
+using ARKeth Smart Contract guarantees:
 <pre>
-1.	Token Supply
-1.1	Exclusive issue. Only one user, the contract owner, can issue tokens.
-1.2	The Advertisers can issue a fraction of a Token or whatever amount per click on a specific add they
+1. Token Supply
+1.1 Exclusive issue. Only one user, the contract owner, can issue tokens.
+1.2 The Advertisers can issue a fraction of a Token or whatever amount per click on a specific add they
 chose.
-1.3	A payment is made to a ARKToken wallet.
-2.	Transparency
-2.1	Balance. The information on the number of tokens held by any user is public.
-2.2	Transfers. All information on transfers is public and can be traced back in time.
-3.	Ownership
-3.1	Scope. Only Ethereum users and contracts can be token holders.
-3.2	Uniqueness. Each token belongs to one user-owner. There are no shared tokens.
-3.3	Right to transfer. A token can be transferred to another user only by the direct command of its
+1.3 A payment is made to a ARKToken wallet.
+2. Transparency
+2.1 Balance. The information on the number of tokens held by any user is public.
+2.2 Transfers. All information on transfers is public and can be traced back in time.
+3. Ownership
+3.1 Scope. Only Ethereum users and contracts can be token holders.
+3.2 Uniqueness. Each token belongs to one user-owner. There are no shared tokens.
+3.3 Right to transfer. A token can be transferred to another user only by the direct command of its
 owner or by the command of the receiver directly authorized by the owner. No token transfer may
 be initiated by another user.
-4.	Contract Management
-4.1	Replacement. The contract owner can relinquish the ownership in favor of any other Ethereum user
+4. Contract Management
+4.1 Replacement. The contract owner can relinquish the ownership in favor of any other Ethereum user
 or contract.
-4.2	Blockade. The contract owner can stop or resume token transfers between token holders at any
+4.2 Blockade. The contract owner can stop or resume token transfers between token holders at any
 time
-5.	Miscellaneous
-5.1	Recovery. Any call to the contract which results in an error does not change the users' tokens or
+5. Miscellaneous
+5.1 Recovery. Any call to the contract which results in an error does not change the users' tokens or
 Ether balance, except for the gas spent on the transaction.
-5.2	Safe Approval. A call to 3-parameter approve() function guarantees  that spender gets new
+5.2 Safe Approval. A call to 3-parameter approve() function guarantees  that spender gets new
 allowance only if current allowance equals   presumed allowance. It is recommended to use the 3-
 parameter approve for all approve() calls taking the presumed allowance as the second input.
-6.	A Token can be used on the ARK system to place an ad
-6.1	A smart contract is used to buy an ad at current rate and transfer value from the owner to social
+6. A Token can be used on the ARK system to place an ad
+6.1 A smart contract is used to buy an ad at current rate and transfer value from the owner to social
 platform owner.
-6.2	Another payment smart contract is made or offered at the time of the click event from the owner to
+6.2 Another payment smart contract is made or offered at the time of the click event from the owner to
 user of social platform.
-6.3	If the user of said social platform does not have a ARKeth wallet the user can opt to create a ARKeth
+6.3 If the user of said social platform does not have a ARKeth wallet the user can opt to create a ARKeth
 wallet, donate their earning to a specific pool or not except the payment.
 </pre>
 
@@ -280,16 +276,17 @@ Road Map
 # 16 Projected Timeline
 ## 16.1 Timeline
 <pre>
-PHASE 1
-•	January 2018 - ARKeth idea formed from the end of 2017 and up until recently the ARKeth
+### PHASE 1
+• January 2018 - ARKeth idea formed from the end of 2017 and up until recently the ARKeth
 platform is now ready to start its Journey.
-•	March 2018 -  The ARKeth platform will hire the initial core team.
-•	April 2018 -  The ARKeth platform will launch the pre-sale site.
-•	April 2018 - First pre-sale batch release with a goal of 20 million ARK Token goal.
-•	May 2018 - Second pre-sale Bach release with a goal of 20 million ARK Token goal.
-•	May 2018 - The core development team will be onboarded to start the core development work
+• March 2018 -  The ARKeth platform will hire the initial core team.
+• April 2018 -  The ARKeth platform will launch the pre-sale site.
+• April 2018 - First pre-sale batch release with a goal of 20 million ARK Token goal.
+• May 2018 - Second pre-sale Bach release with a goal of 20 million ARK Token goal.
+• May 2018 - The core development team will be on boarded to start the core development work
 on the ARKeth add platform.
-PHASE 2
+
+### PHASE 2
 •	September 2018 - ARKeth MVP Ad Platform initial launch.
 •	October 2018 -  The ARKeth platform Team will hire the initial core sales team.
 •	November 2018 -  The ARKeth platform will launch the ARKeth Token wallet site.
@@ -300,25 +297,25 @@ PHASE 2
 # 17 Risk Factors
 Risk Factors
 <pre>
-1.	The purchase of tokens involves a high degree of risk: including but not limited to the risks
+1. The purchase of tokens involves a high degree of risk: including but not limited to the risks
 described below. Before acquiring ARK tokens on the ARKeth platform, it is recommended that
 each participant carefully weighs all the information and risks detailed in the White Paper, and,
 specifically, the following risk factors.
-2.	Loss or destruction of the private key: Cryptocurrencies are stored in a digital wallet and are
+2. Loss or destruction of the private key: Cryptocurrencies are stored in a digital wallet and are
 controllable only by the possessor of both the public key and the private key relating to the
 digital wallet in which the bitcoins are held, both of which are unique.
-3.	Other cyber-security risks including malicious activity: Trading platforms and third-party service
+3. Other cyber-security risks including malicious activity: Trading platforms and third-party service
 providers may be vulnerable to hacking or other malicious activities.
-4.	Risks associated with peer-to-peer transactions: Digital currencies can be traded on numerous
+4. Risks associated with peer-to-peer transactions: Digital currencies can be traded on numerous
 online platforms, through third party service providers and as peer-to-peer transactions
 between parties.
-5.	Other risks related to trading platforms and exchanges: Digital currency trading platforms,
+5. Other risks related to trading platforms and exchanges: Digital currency trading platforms,
 largely unregulated and providing only limited transparency with respect to their operations,
 have come under increasing scrutiny due to cases of fraud, business failure or security breaches,
 where investors could not be compensated for losses suffered.
-6.	Loss of confidence in digital currencies: Digital currencies are part of a new and rapidly evolving
+6. Loss of confidence in digital currencies: Digital currencies are part of a new and rapidly evolving
 "digital assets industry", which itself is subject to a high degree of uncertainty.
-7.	Regulations preventing or restricting trading of digital currencies: There are significant
+7. Regulations preventing or restricting trading of digital currencies: There are significant
 inconsistencies among various regulators with respect to the legal status of digital currencies.
 </pre>
 
@@ -351,7 +348,6 @@ interact with ads. This include mobile phone markets and integration with other 
 such as radio and analog hdtv.
 
 # 19 Notes and Further Reading
-
 ## Notes
 1. As Ethereum matures and develops more capability as a platform one day it will be a robust enough environment that can be thought of as Serverless or cloud computing environment. Currently its a the start of the journey.
 
