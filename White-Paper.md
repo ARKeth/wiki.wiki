@@ -182,7 +182,7 @@ wallet.
 
 # 9 ARKeth Token Architecture
 ## 9.1	Architecture HLSD Overview
-Insert Image
+![HLSD](https://img1.wsimg.com/isteam/ip/dbf91e91-c567-445c-b50f-4b5f83e344d3/c4227c81-f5f5-479b-9fbf-a818d3756baf.PNG)
 
 # 10 Token Pricing At ICO
 ## 10.1	Pricing Overview
