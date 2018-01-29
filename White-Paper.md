@@ -54,7 +54,7 @@ Contents
 18. ARKeth Valuation
     18.1 ARKeth Valuation
 19. Value Add to Advertisers
-2-. Notes and Further Reading
+20. Notes and Further Reading
 </Pre>
 
 # 1. About This Document
