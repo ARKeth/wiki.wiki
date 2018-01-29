@@ -53,7 +53,8 @@ Contents
     17.1 Risk Factors
 18. ARKeth Valuation
     18.1 ARKeth Valuation
-19. Notes and Further Reading
+19. Value Add to Advertisers
+2-. Notes and Further Reading
 </Pre>
 
 # 1. About This Document
@@ -197,7 +198,7 @@ something back for clicking on ads.
 
 # 11 Payment Terms
 ## 11.1	Payment Terms
-ARK tokens will be available for purchase on pre-sale starting on May 1st, 2018 and during the Token
+ARKeth tokens will be available for purchase on pre-sale starting on May 1st, 2018 and during the Token
 Launch from May 15st, 2018. There will be subsequent token batches. ARKeth Tokens can be acquired with BTC, ETH, LTC or fiat currencies via the following website: https://arkethtoken.com/. Transfers can be made from any BTC, ETH or LTC wallet and wire information will also be provided.
 
 Funds are credited to the participants account at https://arkethtoken.com/ where they will be
@@ -208,7 +209,7 @@ their https://arkethtoken.com/ accounts, but they will not be able to acquire AR
 of the Token Launch unless they purchase the ARK tokens on pre-sale through the sales team.
 Accounts will be protected from unauthorized access by a two-factor authentication system.
 Original payments made in BTC, LTC and ETH will be converted to USD at the rate effective at the time
-when the rights to GMT tokens were reserved.
+when the rights to ARKeth tokens were reserved.
 
 # 12 Token Launch Platform
 ## 11.1	ARKToken Launch Platform
@@ -343,9 +344,18 @@ Arketh will be the first player on the Ethereum blockchain platform introducing 
 advertising and paying users back to endure ads. There are more emerging markets this
 platform can be part of as society moves from traditional advertising to paying to view or
 interact with ads. This include mobile phone markets and integration with other analog platform
-such as radio and analog hdtv.
+such as radio and analog HDTV.
 
-# 19 Notes and Further Reading
+# 19 Value Add to Advertisers
+## More value to advertising customers
+* The ARKeth platform can provide localized test market strategies for Advertisers.
+* The platform along with AI deep learning can do predictive analysis on markets and social platform behavior to help drive decision making for ad placement on specific social platforms using ARKeth Ad Space Compare (ASC) tools.
+* The AI system along with the blockchain tracks the click usage data anonymously through the distributed ARKeth Platform to do predictive ad trends for the advertisers. 
+* Click through conversion rates tracking.
+* Gaming theory applied: ARKeth will create a new gaming theory platform to turn ad comping's into feverish games allowing advertises to make random or the Nth user clicking on the ad provide higher payouts.
+* Value proposition cost?
+
+# 20 Notes and Further Reading
 ## Notes
 1. As Ethereum matures and develops more capability as a platform one day it will be a robust enough environment that can be thought of as Serverless or cloud computing environment. Currently its a the start of the journey.
 
