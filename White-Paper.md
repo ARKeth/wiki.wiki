@@ -75,8 +75,7 @@ The purpose of this document is to present the ARKeth project & token technology
 with the forthcoming proposed ICO. The information set forth below may not be exhaustive and does
 not imply any elements of a contractual relationship. Its sole purpose is to provide relevant and
 reasonable information to potential token holders and stake holder in order for them to determine
-whether to undertake a thorough analysis of the company with the intent of acquiring ARKeth Tokens or
-using the ARKeth platform.
+whether to undertake a thorough analysis of the company with the intent of acquiring ARKeth Tokens, participating in the ARKeth project or using the ARKeth platform.
 
 Nothing in this document shall be deemed to constitute a prospectus of any sort or a solicitation for
 investment, nor does it in any way pertain to an offering or a solicitation of an offer to buy any securities
