@@ -187,14 +187,14 @@ wallet.
 
 # 10 Token Pricing At ICO
 ## 10.1	Pricing Overview
-ARK Tokens will be priced at $0.05 each. Discounts will be applied towards the purchase of presale
+* ARK Tokens will be priced at $0.05 each. Discounts will be applied towards the purchase of pre-sale
 ARKeth Tokens on the ARKethToken.com platform (ETH, BTC, and BCH will be the first ones
-available).
-The ARKeth Platform and Token (ARK) will be a state of the art advertising platform that pays users
-ARK Tokens fractions for ad clicks and provide bleeding edge AI deep learning to provide predictive
+to exchange).
+* The ARKeth Platform and Token (Trading Symbol TBD) will be a state of the art advertising platform that pays users
+ARKeth Tokens fractions for ad clicks and provide bleeding edge AI deep learning to provide predictive
 analysis to advertises.
-For the first time ever, ARKeth token holders will be able to trade advertising to value and git
-something back for clicking on ads.
+* For the first time ever, ARKeth token holders will be able to trade advertising to value and git
+something back for clicking ads and watching/listening to video/audio ads.
 
 # 11 Payment Terms
 ## 11.1	Payment Terms
