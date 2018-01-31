@@ -54,7 +54,8 @@ Contents
 18. ARKeth Valuation
     18.1 ARKeth Valuation
 19. Value Add to Advertisers
-20. Notes and Further Reading
+20. Value Add to Users
+21. Notes and Further Reading
 </Pre>
 
 # 1. About This Document
@@ -351,13 +352,18 @@ such as radio and analog HDTV.
 * The AI system along with the blockchain tracks the click usage data anonymously through the distributed ARKeth Platform to do predictive ad trends for the advertisers. 
 * Click through conversion rates tracking.
 * Gaming theory applied: ARKeth will create a new gaming theory platform to turn ad comping's into feverish games allowing advertises to make random or the Nth user clicking on the ad provide higher payouts.
-* Value proposition cost?
+* Advertising Value proposition cost?
 
-# 20 Notes and Further Reading
+# 20 Value Add to Users
+## More value to user community
+* Status based rewards for users (The Blue bubble theory)
+* Status ranking system for user community. 
+
+# 21 Notes and Further Reading
 ## Notes
-1. As Ethereum matures and develops more capability as a platform one day it will be a robust enough environment that can be thought of as Serverless or cloud computing environment. Currently its a the start of the journey.
+1. As Ethereum matures and develops more capability as a platform one day it will be a robust enough environment that can be thought of as Serverless or cloud computing environment. Currently it's a the start of that journey.
 
 ## Further Reading
-1. [Ethereum White Paper](https://github.com/ethereum/wiki/wiki).
-
+1. [Original Bitcoin White Paper](https://bitcoin.org/bitcoin.pdf).
+2. [Ethereum White Paper](https://github.com/ethereum/wiki/wiki).
 
