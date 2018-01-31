@@ -65,7 +65,7 @@ other lines of ARKeth products.
 
 ## 1.2	Purpose
 The purpose is to give insight in to what the ARKeth project is and provide valuation of the company.
-This is still in it's very early stage of development but provides a good high level concepts and can answer
+This is still in it's very early stage of development and provides a good high level concepts and can answer
 some of the question a perspective participant can use if they interested in investing or participating in
 this project.
 
@@ -113,7 +113,7 @@ video ads on large social platforms and we're not getting anything in return for
 and Artist Jose F. Sosa designed the platform that will be the premier social ad platform that pays users
 for clicking on ads as well as paying the hosting companies for the ad space.
 
-The platform will use Blockchain, AI and Cryptocurrency to place ads on social platforms and pay
+The platform will use Blockchain, AI and Smart Contracts to place and track ads on social platforms and pay
 participants a small amount of token in ARKeth Cryptocurrency for participating in clicking the ads or
 watching the ads in videos and trading the ARK tokens for value.
 
@@ -130,7 +130,7 @@ Radio and analog markets can also be part of this trend when the technology beco
 
 # 4 What is the ARketh TOKEN
 ## 4.1	The ARKeth Token
-The ARKeth token is a cryptocurrency that runs on the Ethereum rails and an Ad systems pays both the
+The ARKeth token is a cryptocurrency that runs on the Ethereum platform and an Ad systems pays both the
 advertising platforms such as Google and Facebook with two key differences it also pays the users
 clicking on the ads and offers AI predictive AI analysis to advertisers. Creating a Win 5X situation for all.
 1. The Platform Owners win by hosting the ads and getting paid.
@@ -143,11 +143,8 @@ and track-ability for their ads.
 # 5 Blockchain Ecosystem
 ## 5.1 Ecosystem overview
 Credit card encryption chips fundamentally altered our perceptions of financial security-and according
-to the MIT Enterprise Forum, blockchain technology has the potential to do the same. From funding and
-regulations, to tangible technology rollouts
-Blackchin is an innovation & disruptive technology led by innovators, thought leaders, researchers, and
-business luminaries. The next frontier of Finance, Currencies, Distributed application, Trading platforms,
-culture and art will be disturbed by the Blockchain technology.
+to the MIT Enterprise forum, Blockchain technology has the potential to do the same. From funding and
+regulations, to tangible technology roll-outs Blockchain is an innovation & disruptive technology led by innovators, thought leaders, researchers, and business luminaries. The next frontier of Finance, Currencies, Distributed application, Trading platforms, culture and art will be disturbed by the Blockchain technology.
 
 # 6 ARketh Transaction Process
 ## 6.1 Transaction Process Overview
@@ -285,11 +282,11 @@ platform is now ready to start its Journey.
 on the ARKeth add platform.
 
 ### PHASE 2
-•	September 2018 - ARKeth MVP Ad Platform initial launch.
-•	October 2018 -  The ARKeth platform Team will hire the initial core sales team.
-•	November 2018 -  The ARKeth platform will launch the ARKeth Token wallet site.
-•	December 2018 - ARKeth initial MVP Analytics platform starts.
-•	March 2019 - ARKeth initial MVP Analytics platform launch.
+• September 2018 - ARKeth MVP Ad Platform initial launch.
+• October 2018 -  The ARKeth platform Team will hire the initial core sales team.
+• November 2018 -  The ARKeth platform will launch the ARKeth Token wallet site.
+• December 2018 - ARKeth initial MVP Analytics platform starts.
+• March 2019 - ARKeth initial MVP Analytics platform launch.
 </pre>
 
 # 17 Risk Factors
@@ -323,17 +320,17 @@ inconsistencies among various regulators with respect to the legal status of dig
 contract technology along with AWS Serverless backend and API stack for the ad platform. in the
 future, the entire platform will be on the distributed Ethereum blockchain platform as CI/CD and
 innovative deployment and message Queues modeless emerge on the Ethereum platform.
-* ''' The Team -''' We are a strong business minded, relation building team. Starting with the CEO and
+* **The Team **- We are a strong business minded, relation building team. Starting with the CEO and
 CTO this team has attracted partnerships with Google and Facebook and over 10000 early
 adopters. ARKeth also has strong leadership in marketing with the latest hiring of ARKeth
 Marketing managing director.
 * Vision - ARKeth to be the premier leader in socialized advertising.
 * Motto -  Social Advertising Democratized.
-* ARKeth Exciting new technologies for the future.
-:Gaming theory models for Advertisers.
-:ARKeth Token Investment platform on Binance and other exchanges.
-:AI Deep Leering analyzing click data and doing predictive analysis for advertising.
-:Video ads on online video platform such as Netflicks and Hulu.
+* ARKeth is an Exciting new technologies for the future.
+* * Gaming theory models for Advertisers.
+* * ARKeth Token Investment platform on Binance and other exchanges.
+* * AI Deep Leering analyzing click data and doing predictive analysis for advertising.
+* * Video ads on online video platform such as Netflicks and Hulu.
 * Scope -The main differentiators of the ARKeth platform is to pay the community of users back
 for enduring video ads and ads in social platforms. Create a new gaming platform to turn ad
 comping's into feverish games allowing advertises to make random or the n*th user clicking on
