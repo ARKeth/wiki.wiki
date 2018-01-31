@@ -1,6 +1,6 @@
 # How to contribute
 
-We want to contributors to read this file before they start contributing too the ARKeth Project.
+Contributors please to read this file before starting contributions to the ARKeth Project.
 
 ## ARKeth Core, Modules & Platform
 
@@ -21,7 +21,7 @@ Getting started follow the instruction links below for each of the different pro
 
 ## Writing readable Code
 
-We need to using readable coding standards for developing new features or fixing bugs.
+We need to write readable coding using standards and publicly excepted guides for developing new features or fixing bugs.
 
 ## Making Trivial Changes
 
