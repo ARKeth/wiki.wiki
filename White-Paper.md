@@ -65,7 +65,7 @@ other lines of ARKeth products.
 
 ## 1.2	Purpose
 The purpose is to give insight in to what the ARKeth project is and provide valuation of the company.
-This is still in it's very early stage of development and provides a good high level concepts and can answer
+This is still in it's very early stage of development and provides a good high level concepts as well as can answer
 some of the question a perspective participant can use if they interested in investing or participating in
 this project.
 
