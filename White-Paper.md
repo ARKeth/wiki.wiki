@@ -10,7 +10,6 @@
 ARKeth TOKEN PAPER
 
 
-January 17, 2018
 
 __TOC__
 <Pre>
