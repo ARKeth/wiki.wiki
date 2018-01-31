@@ -4,7 +4,7 @@ Contributors please to read this file before starting contributions to the ARKet
 
 ## ARKeth Core, Modules & Platform
 
-The community can work on various open source projects ranging from the Core Blockchain to various modules and even 
+The community can work on all open source ARKeth projects ranging from the Core Blockchain technology to various modules and even the key platform feature sets.
 
 ## Getting Started
 
