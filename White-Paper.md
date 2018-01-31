@@ -133,13 +133,14 @@ Radio and analog markets can also be part of this trend when the technology beco
 ## 4.1	The ARKeth Token
 The ARKeth token is a cryptocurrency that runs on the Ethereum platform and an Ad systems pays both the
 advertising platforms such as Google and Facebook with two key differences it also pays the users
-clicking on the ads and offers AI predictive AI analysis to advertisers. Creating a Win 5X situation for all.
+clicking on the ads and offers AI predictive analysis to advertisers. Creating a Win 5X situation for the digital economy.
 1. The Platform Owners win by hosting the ads and getting paid.
 2. The Users wins by clicking on the ads they get paid.
 3. The Advertisers win by getting more out of the platform with more clicks, conversion
 and track-ability for their ads.
 4. The ARKeth team wins by inventing such a cool innovative technology.
 5. The Community of Investors win as they trade the token for value.
+6. There is also a community of Ethereum minors that also win they manage the energy to compute the transactions of Smart Contracts in the system.
 
 # 5 Blockchain Ecosystem
 ## 5.1 Ecosystem overview
