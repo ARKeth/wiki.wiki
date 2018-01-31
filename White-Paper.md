@@ -139,7 +139,7 @@ clicking on the ads and offers AI predictive analysis to advertisers. Creating a
 and track-ability for their ads.
 4. The ARKeth team wins by inventing such a cool innovative technology.
 5. The Community of Investors win as they trade the token for value.
-6. There is also a community of Ethereum minors that also win they manage the energy to compute the transactions of Smart Contracts in the system.
+6. There is also a community of Ethereum minors that also win, they manage the energy to compute the transactions of Smart Contracts in the system.
 
 # 5 Blockchain Ecosystem
 ## 5.1 Ecosystem overview
