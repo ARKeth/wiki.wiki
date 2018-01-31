@@ -319,17 +319,17 @@ inconsistencies among various regulators with respect to the legal status of dig
 
 # 18 ARKeth Valuation
 ## 18.1 The Value Proposition
-* Today ARKeth is Starting on the Ethereum Rails platform and building on top of the smart
+* **Today** ARKeth is Starting on the Ethereum Rails platform and building on top of the smart
 contract technology along with AWS Serverless backend and API stack for the ad platform. in the
 future, the entire platform will be on the distributed Ethereum Blockchain platform as CI/CD and
 innovative deployment, serverless and messaging queues models emerge on the Ethereum platform.
-* **The Team **- We are a strong business minded, relation building team. Starting with the CEO and
+* **The Team**- We are a strong business minded, relation building team. Starting with the CEO and
 CTO this team has attracted partnerships with Google and Facebook and over 10000 early
 adopters. ARKeth also has strong leadership in marketing with the latest hiring of ARKeth
 Marketing managing director.
 * **Vision** - ARKeth to be the premier leader in socialized advertising.
 * **Motto** -  Social Advertising Democratized.
-*** ARKeth** is an Exciting new technologies for the future.
+* **ARKeth** is an Exciting new technologies for the future.
 * * Gaming theory models for Advertisers.
 * * ARKeth Token Investment platform on Binance and other exchanges.
 * * AI Deep Leering analyzing click data and doing predictive analysis for advertising.
@@ -338,7 +338,7 @@ Marketing managing director.
 for enduring video ads and ads in social platforms. Create a new gaming platform to turn ad
 comping's into feverish games allowing advertises to make random or the n*th user clicking on
 the ad for higher payouts.
-* New vs. Existing Market - This is a new market that has no market leaders at the moment
+* **New vs. Existing Market** - This is a new market that has no market leaders at the moment
 Arketh will be the first player on the Ethereum blockchain platform introducing game theory for
 advertising and paying users back to endure ads. There are more emerging markets this
 platform can be part of as society moves from traditional advertising to paying to view or
