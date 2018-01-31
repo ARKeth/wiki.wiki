@@ -148,7 +148,6 @@ regulations, to tangible technology roll-outs Blockchain is an innovation & disr
 
 # 6 ARketh Transaction Process
 ## 6.1 Transaction Process Overview
-
 The ARketh transaction Process works by using smart contract to exchange value. A user of the platform
 can initiate a transaction in 4 ways after creating a ARKeth wallet.
 1. Investing through exchanges such as Binance normal Binance transaction apply.
@@ -267,6 +266,9 @@ obtained by exploring the contract storage using Blockchain Explorers.
 
 # 15 Road Map
 Road Map
+![Road Map](https://img1.wsimg.com/isteam/ip/dbf91e91-c567-445c-b50f-4b5f83e344d3/c98491f7-5b27-4220-95d6-6542cf7b6567.PNG)
+
+
 
 # 16 Projected Timeline
 ## 16.1 Timeline
