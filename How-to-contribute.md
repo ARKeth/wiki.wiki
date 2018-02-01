@@ -1,10 +1,18 @@
+# Contributing to ARKeth
+
+ARKeth is an open source project.
+
+## Contribution guidelines
+
+### Pull requests
+
 # How to contribute
 
 Contributors please to read this file before starting contributions to the ARKeth Project.
 
 ## ARKeth Core, Modules & Platform
 
-The community can work on all open source ARKeth projects ranging from the Core Blockchain technology to various modules and even the key platform feature sets.
+The community can work on all open source ARKeth projects ranging from the core Blockchain technology to various modules and even the key platform feature sets.
 
 ## Getting Started
 
