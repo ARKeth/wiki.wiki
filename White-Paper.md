@@ -111,7 +111,7 @@ The ARKeth Project name was inspired by of a great sci-fi hero character in The
 Steel Remains novel written by Richard K. Morgan. 
 
 **The ARKeth Ad Project came into existence because of these specific issue:**
-* Social platform exploit users usually by forcing them to watch video ads on YouTube, scroll through ads in our social sites including Facebook, Twitter and accidentally clicking on web ads they are not interested in. 
+* Social platforms exploit users usually by forcing them to watch video ads on YouTube, scroll through ads in our social sites including Facebook, Twitter and accidentally clicking on web ads they are not interested in. 
 * Our Attention and behavior of watching ads or scrolling through long ads on social platforms remain un-rewarded.
 * User's attention is one of our most important & valuable assets and they are not getting anything in return for it. 
 
