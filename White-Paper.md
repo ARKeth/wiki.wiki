@@ -108,10 +108,16 @@ prevail.
 # 3 ARKeth Token & Platform Project Summery
 ## 3.1	Overview of the ARKeth Token & Platform Project
 The ARKeth Project name came into existence from the inspiration of a great sci-fi hero character in The
-Steel Remains book written by Richard K. Morgan. In addition, we click on web ads and must watch
-video ads on large social platforms and we're not getting anything in return for it. Software Architect
-and Artist Jose F. Sosa designed the platform that will be the premier social ad platform that pays users
-for clicking on ads as well as paying the hosting companies for the ad space.
+Steel Remains book written by Richard K. Morgan. 
+
+**The ARKeth project came into existence because of these specific issue:**
+* Social platform exploit users usually by forcing them to watch video ads on YouTube, scroll through ads in our social sites including Facebook, Twitter and accidentally clicking on web ads they are not interested in. 
+* Our Attention and behavior of watching ads or scrolling through long ads on social platforms remain un-rewarded.
+* User's attention is one of our most important & valuable assets and they are not getting anything in return for it. 
+
+We designed ARKeth to be the premier social ad platform that pays users for their attention as well as for clicking on ads and providing AI analytics for the advertisers. The platform tracks the click usage data anonymously through the distributed ARKeth platform to predict ad trends for the advertisers. 
+
+Game Theory Applied: creating a new gaming ad platform to turn ad campaign's into feverish games allowing advertises to make random or the Nth user clicking on the ad for higher payouts. 
 
 The platform will use Blockchain, AI and Smart Contracts to place and track ads on social platforms and pay
 participants a small amount of token in ARKeth Cryptocurrency for participating in clicking the ads or
