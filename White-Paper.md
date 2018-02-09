@@ -1,5 +1,5 @@
 ## The Next-Generation Social Ad Platform and Decentralized Application
-## ARKeth TOKEN PROJECT
+## ARKeth ADVERTISING PLATFORM PROJECT
 
 ### Social Advertising Democratized & Globally Monetized
 
@@ -7,7 +7,7 @@
 [ARKeth web site](https://www.ARketh.Com).
 
 
-ARKeth TOKEN PAPER
+ARKeth TOKEN & PROJECT PAPER
 
 
 
