@@ -107,10 +107,10 @@ prevail.
 
 # 3 ARKeth Token & Platform Project Summery
 ## 3.1	Overview of the ARKeth Token & Platform Project
-The ARKeth Project name came into existence from the inspiration of a great sci-fi hero character in The
-Steel Remains book written by Richard K. Morgan. 
+The ARKeth Project name was inspired by of a great sci-fi hero character in The
+Steel Remains novel written by Richard K. Morgan. 
 
-**The ARKeth project came into existence because of these specific issue:**
+**The ARKeth Ad Project came into existence because of these specific issue:**
 * Social platform exploit users usually by forcing them to watch video ads on YouTube, scroll through ads in our social sites including Facebook, Twitter and accidentally clicking on web ads they are not interested in. 
 * Our Attention and behavior of watching ads or scrolling through long ads on social platforms remain un-rewarded.
 * User's attention is one of our most important & valuable assets and they are not getting anything in return for it. 
@@ -166,13 +166,10 @@ the social platform and the users.
 
 # 7 History of ICO's 
 ## 7.1	ICO History Overview
-* In 2017 - The era of the ICO's began.
-* Millions of dollars have been invested into projects with the promise of new disruptive technologies,
-and quick aggressive profits. Some were the real thing, most were not. It was at this time that the
-ARKeth team started looking for a solution to create an ad platform that pays users back.
-* Welcome to the platform that has the synergy to be successful. With developers & partners joining every day and markets
-responding to these trends, including Blockchain and AI technology faster than ever before in history.
-* In 2018 start the journey with us.
+* In 2017 – The era of the ICO’s began. 
+* Millions of dollars have been invested into projects with the promise of new disruptive technologies, and quick aggressive profits. Some were the real thing, most were not. It was at this time that the ARKeth team started looking for a solution to create an ad platform that pays users back using the Blockchain and Machine Learning.  
+* Welcome to the ARKeth platform we have the synergy to succeed. With partners and members joining everyday and markets responding to these trends, including AI and Blockchain technology faster than ever before in history. 
+* In 2018 start the journey with ARKeth a Blockchain company.
 
 # 8 How ARKeth Tokens Work
 ## 8.1	ARKTokens in the System
