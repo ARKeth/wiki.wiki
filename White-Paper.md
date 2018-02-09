@@ -337,7 +337,7 @@ Marketing managing director.
 * * ARKeth Token Investment platform on Binance and other exchanges.
 * * AI Deep Leering analyzing click data and doing predictive analysis for advertising.
 * * Video ads on online video platform such as Netflicks and Hulu.
-* **Scope** -The main differentiation of the ARKeth platform is that it pay the community of users back
+* **Scope** -The main differentiation of the ARKeth platform is that it pays the community of users back
 for enduring video ads and ads in social platforms. Create a new gaming platform to turn ad
 comping's into feverish games allowing advertises to make random or the n*th user clicking on
 the ad for higher payouts.
