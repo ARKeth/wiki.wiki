@@ -17,55 +17,40 @@ Table of Contents
    * [Table of Contents](#table-of-contents)
    * [1. About This Document](#1-about-this-document)
       * [1.1 Audience](#11audience)
+      * [1.2 Purpose](#12Purpose)
    * [2. Legal Disclaimer](#2-legal-disclaimer)
       * [2.1 Disclaimer](#11audience)
    * [3. ARKeth Token & Platform Project Summery](#3-arketh-token--platform-project-summery)
       * [3.1 Overview of the ARKeth Token & Platform Project](#31overview-of-the-arketh-token--platform-project)
-__TOC__
-<Pre>
-Contents
-1. About This Document
-    1.1 Audience
-    1.2 Purpose
-2. Legal Disclaimer
-    2.1 Disclaimer
-3. ARKeth Token & Platform Project Summery
-    3.1 Overview of the ARKeth Token & Platform Project
-    3.2 The AI System
-4. What is the ARketh TOKEN
-    4.1 The ARKeth Token
-5. Blockchain Ecosystem
-    5.1 Blockchain Ecosystem overview
-6. ARketh transaction Process
-    6.1 ARketh transaction Process
-7. History of ICO's Process
-    7.1 CO History Overview
-8. How ARKeth Tokens Work
-    8.1 ARKTokens in the System
-9. ARKeth Token Architecture
-    9.1 Architecture HLSD Overview
-10. Token Pricing At ICO
-    10.1 Pricing Overview
-11. Payment Terms
-    11.1 Payment Terms overview
-12. Token Launch Platform
-    12.1 Token Launch Platform
-13. Token Safeguards And Characteristics
-    13.1 Token Safeguards and Characteristics
-14. Uncertainty Provision
-    14.1 Uncertainty Provision
-15. Road Map
-    15.1 RoadMap
-16. Projected Timeline
-    16.1 Timeline
-17. Risk Factors
-    17.1 Risk Factors
-18. ARKeth Valuation
-    18.1 ARKeth Valuation
-19. Value Add to Advertisers
-20. Value Add to Users
-21. Notes and Further Reading
-</Pre>
+      * [3.2 The AI System](#32theaisystem)
+   * [4. What is the ARketh TOKEN](#4-what-is-the-arketh-token)
+      * [4.1 The ARKeth Token](#41the-arketh-token)
+   * [5. Blockchain Ecosystem](#5-blockchain-ecosystem)
+      * [5.1 The ARKeth Token](#41the-arketh-token)
+   * [6. ARketh transaction Process](#6-arketh-transaction-process)
+      * [6.1 ARketh transaction Process](#61-transaction-process-overview)
+   * [7. History of ICO's Process](#7-history-of-icos)
+      * [7.1 CO History Overview](#71ico-history-overview)
+   * [8. How ARKeth Tokens Work](#8-how-arketh-tokens-work)
+      * [8.1 ARKTokens in the System](#81arktokens-in-the-system)
+   * [9. ARKeth Token Architecture](#9-arketh-token-architecture)
+      * [9.1 Architecture HLSD Overview](#91architecture-hlsd-overview)
+   * [10. Token Pricing At ICO](#10-token-pricing-at-ico)
+      * [10.1 Pricing Overview](#101pricing-overview)
+   * [11. Payment Terms](#11-payment-terms)
+      * [11.1 Payment Terms overview](#111payment-terms)
+   * [12. Token Launch Platform](#12-token-launch-platform)
+      * [12.1 Token Launch Platform](#121arktoken-launch-platform)
+   * [13. Token Safeguards And Characteristics](#13-token-safeguards-and-characteristics)
+      * [13.1 Token Safeguards and Characteristics](#131arketh-safeguards-and-characteristics)
+   * [14. Uncertainty Provision](#14-uncertainty-provision)
+   * [15. Road Map](#15-road-map)
+   * [17. Risk Factors](#17-risk-factors)
+      * [17.1 Risk Factors](#161-timeline)
+   * [18. ARKeth Valuation](#18-arketh-valuation)
+   * [19. Value Add to Advertisers](#19-value-add-to-advertisers)
+   * [20. Value Add to Users](#20-value-add-to-users)
+   * [21. Notes and Further Reading](#21-notes-and-further-reading)
 
 # 1. About This Document
 ## 1.1	Audience
@@ -221,7 +206,7 @@ Original payments made in BTC, LTC and ETH will be converted to USD at the rate 
 when the rights to ARKeth tokens were reserved.
 
 # 12 Token Launch Platform
-## 11.1	ARKToken Launch Platform
+## 12.1	ARKToken Launch Platform
 ARKeth Pre-Sale Platform
 The ARKeth Token Launch will be conducted through the https://www.ARKethToken.com/ platform. All
 payments for ARK tokens will be collected by the same platform. Upon the completion of the Token
