@@ -15,11 +15,12 @@ Table of Contents
 =================
 
    * [Table of Contents](#table-of-contents)
-   * [1. About This Document](#about-this-document)
-   * [2. Legal Disclaimer](#2.-about-this-document)
-      * [2.1 Disclaimer](#2.1-audience)
-   * [3. ARKeth Token & Platform Project Summery](#3.-arketh-token-&-platform-project-summery)
-      * [3.1 Overview of the ARKeth Token & Platform Project](#3.1-overview-of-the-arketh-token-&-platform Project)
+   * [1. About This Document](#1-about-this-document)
+      * [1.1 Audience](#11audience)
+   * [2. Legal Disclaimer](#2-legal-disclaimer)
+      * [2.1 Disclaimer](#11audience)
+   * [3. ARKeth Token & Platform Project Summery](#3-arketh-token--platform-project-summery)
+      * [3.1 Overview of the ARKeth Token & Platform Project](#31overview-of-the-arketh-token--platform-project)
 __TOC__
 <Pre>
 Contents
@@ -66,7 +67,6 @@ Contents
 21. Notes and Further Reading
 </Pre>
 
-{anchor: about-this-document}
 # 1. About This Document
 ## 1.1	Audience
 
