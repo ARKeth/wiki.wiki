@@ -112,7 +112,7 @@ Steel Remains novel written by Richard K. Morgan.
 
 We designed ARKeth to be the premier social ad platform that pays users for their attention as well as for clicking on ads and providing AI analytics for the advertisers. The platform tracks the click usage data anonymously through the distributed ARKeth platform to predict ad trends for the advertisers. 
 
-Game Theory Applied: creating a new gaming ad platform to turn ad campaign's into feverish games allowing advertises to make random or the Nth user clicking on the ad for higher payouts. 
+Game Theory Applied: creating a new gaming ad platform to turn ad campaign's into feverish games allowing advertises to make random or the Nth user clicks on the ad for higher payouts. 
 
 The platform will use Blockchain, AI and Smart Contracts to place and track ads on social platforms and pay
 participants a small amount of token in ARKeth Cryptocurrency for participating in clicking the ads or
