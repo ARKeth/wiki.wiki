@@ -60,7 +60,7 @@ Contents
 # 1. About This Document
 ## 1.1	Audience
 
-This document is written for anyone un-familiar with the current ARKeth Token and software project or
+This document is written for anyone unfamiliar with the current ARKeth Token and software project or
 other lines of ARKeth products.
 
 ## 1.2	Purpose
@@ -112,7 +112,7 @@ Steel Remains novel written by Richard K. Morgan.
 
 **The ARKeth Ad Project came into existence because of these specific issue:**
 * Social platforms exploit users usually by forcing them to watch video ads on YouTube, scroll through ads in our social sites including Facebook, Twitter and accidentally clicking on web ads they are not interested in. 
-* Our Attention and behavior of watching ads or scrolling through long ads on social platforms remain un-rewarded.
+* Our Attention and behavior of watching ads or scrolling through long ads on social platforms remain unrewarded.
 * User's attention is one of our most important & valuable assets and they are not getting anything in return for it. 
 
 We designed ARKeth to be the premier social ad platform that pays users for their attention as well as for clicking on ads and providing AI analytics for the advertisers. The platform tracks the click usage data anonymously through the distributed ARKeth platform to predict ad trends for the advertisers. 
@@ -140,7 +140,7 @@ The ARKeth token is a cryptocurrency that runs on the Ethereum platform and an A
 advertising platforms such as Google and Facebook with two key differences it also pays the users
 clicking on the ads and offers AI predictive analysis to advertisers. Creating a Win 5X situation for the digital economy.
 1. The Platform Owners win by hosting the ads and getting paid.
-2. The Users wins by clicking on the ads they get paid.
+2. The Users win by clicking on the ads they get paid.
 3. The Advertisers win by getting more out of the platform with more clicks, conversion
 and track-ability for their ads.
 4. The ARKeth team wins by inventing such a cool innovative technology.
@@ -192,7 +192,7 @@ to exchange).
 * The ARKeth Platform and Token (Trading Symbol TBD) will be a state of the art advertising platform that pays users
 ARKeth Tokens fractions for ad clicks and provide bleeding edge AI deep learning to provide predictive
 analysis to advertises.
-* For the first time ever, ARKeth token holders will be able to trade advertising to value and git
+* For the first time, ARKeth token holders will be able to trade advertising to value and git
 something back for clicking ads and watching/listening to video/audio ads.
 
 # 11 Payment Terms
@@ -222,7 +222,7 @@ issues to follow upon the completion of their respective available dates. The AR
 ## 13.1	ARKeth Safeguards and Characteristics
 Token Safeguards and Characteristics
 ARKeth is an Ethereum token. It complies with ERC-20 - the de-facto standard and widely used token API.
-using ARKeth Smart Contract guarantees:
+Using ARKeth Smart Contract guarantees:
 <pre>
 1. Token Supply
 1.1 Exclusive issue. Only one user, the contract owner, can issue tokens.
@@ -255,7 +255,7 @@ platform owner.
 6.2 Another payment smart contract is made or offered at the time of the click event from the owner to
 user of social platform.
 6.3 If the user of said social platform does not have a ARKeth wallet the user can opt to create a ARKeth
-wallet, donate their earning to a specific pool or not except the payment.
+wallet, donate their earning to a specific pool or not accept the payment.
 </pre>
 
 # 14 Uncertainty Provision
@@ -296,7 +296,6 @@ on the ARKeth add platform.
 </pre>
 
 # 17 Risk Factors
-Risk Factors
 <pre>
 1. The purchase of tokens involves a high degree of risk: including but not limited to the risks
 described below. Before acquiring ARK tokens on the ARKeth platform, it is recommended that
@@ -323,7 +322,7 @@ inconsistencies among various regulators with respect to the legal status of dig
 # 18 ARKeth Valuation
 ## 18.1 The Value Proposition
 * **Today** ARKeth is Starting on the Ethereum Rails platform and building on top of the smart
-contract technology along with AWS Serverless backend and API stack for the ad platform. in the
+contract technology along with AWS Serverless backend and API stack for the ad platform. In the
 future, the entire platform will be on the distributed Ethereum Blockchain platform as CI/CD and
 innovative deployment, serverless and messaging queues models emerge on the Ethereum platform.
 * **The Team**- We are a strong business minded, relation building team. Starting with the CEO and
@@ -332,7 +331,7 @@ adopters. ARKeth also has strong leadership in marketing with the latest hiring 
 Marketing managing director.
 * **Vision** - ARKeth to be the premier leader in socialized advertising.
 * **Motto** -  Social Advertising Democratized.
-* **ARKeth** is an Exciting new technologies for the future.
+* **ARKeth** is an Exciting new technology for the future.
 * * Gaming theory models for Advertisers.
 * * ARKeth Token Investment platform on Binance and other exchanges.
 * * AI Deep Leering analyzing click data and doing predictive analysis for advertising.
@@ -365,7 +364,7 @@ such as radio and analog HDTV.
 
 # 21 Notes and Further Reading
 ## Notes
-1. As Ethereum matures and develops more capability as a platform one day it will be a robust enough environment that can be thought of as Serverless or cloud computing environment. Currently it's a the start of that journey.
+1. As Ethereum matures and develops more capability as a platform one day it will be a robust enough environment that can be thought of as Serverless or cloud computing environment. Currently it's at the start of that journey.
 
 ## Further Reading
 1. [Original Bitcoin White Paper](https://bitcoin.org/bitcoin.pdf).
