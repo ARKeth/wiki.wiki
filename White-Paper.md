@@ -327,7 +327,7 @@ contract technology along with AWS Serverless backend and API stack for the ad p
 future, the entire platform will be on the distributed Ethereum Blockchain platform as CI/CD and
 innovative deployment, serverless and messaging queues models emerge on the Ethereum platform.
 * **The Team**- We are a strong business minded, relation building team. Starting with the CEO and
-CTO this team has attracted partnerships with Google and Facebook and over 10000 early
+CTO this team is working on partnerships with Google and Facebook and over 10000 early
 adopters. ARKeth also has strong leadership in marketing with the latest hiring of ARKeth
 Marketing managing director.
 * **Vision** - ARKeth to be the premier leader in socialized advertising.
@@ -355,7 +355,7 @@ such as radio and analog HDTV.
 * The AI system along with the blockchain tracks the click usage data anonymously through the distributed ARKeth Platform to do predictive ad trends for the advertisers. 
 * Click through conversion rates tracking.
 * Gaming theory applied: ARKeth will create a new gaming platform to turn ad comping's into feverish games allowing advertises to make random or the Nth user clicking on the ad provide higher payouts.
-* Provide histogram modeling for targeting the correct audience groups through deep Machine learning in Data
+* Provide histogram modeling for targeting the correct ads to the correct audience groups through deep Machine learning in Data
 * Advertising Value proposition cost?
 
 # 20 Value Add to Users
