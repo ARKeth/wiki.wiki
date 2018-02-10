@@ -354,7 +354,8 @@ such as radio and analog HDTV.
 * The platform along with AI deep learning can do predictive analysis on markets and social platform behavior to help drive decision making for ad placement on specific social platforms using ARKeth Ad Space Compare (ASC) tools.
 * The AI system along with the blockchain tracks the click usage data anonymously through the distributed ARKeth Platform to do predictive ad trends for the advertisers. 
 * Click through conversion rates tracking.
-* Gaming theory applied: ARKeth will create a new gaming theory platform to turn ad comping's into feverish games allowing advertises to make random or the Nth user clicking on the ad provide higher payouts.
+* Gaming theory applied: ARKeth will create a new gaming platform to turn ad comping's into feverish games allowing advertises to make random or the Nth user clicking on the ad provide higher payouts.
+* Provide histogram modeling for targeting the correct audience groups through deep Machine learning in Data
 * Advertising Value proposition cost?
 
 # 20 Value Add to Users
