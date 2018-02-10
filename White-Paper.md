@@ -15,7 +15,7 @@ Table of Contents
 =================
 
    * [Table of Contents](#table-of-contents)
-   * [1. About This Document](#-1.)
+   * [1. About This Document](#about-this-document)
    * [2. Legal Disclaimer](#2.-about-this-document)
       * [2.1 Disclaimer](#2.1-audience)
    * [3. ARKeth Token & Platform Project Summery](#3.-arketh-token-&-platform-project-summery)
@@ -66,6 +66,7 @@ Contents
 21. Notes and Further Reading
 </Pre>
 
+{anchor: about-this-document}
 # 1. About This Document
 ## 1.1	Audience
 
