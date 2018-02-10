@@ -17,7 +17,7 @@ Table of Contents
    * [Table of Contents](#table-of-contents)
    * [1. About This Document](#1-about-this-document)
       * [1.1 Audience](#11audience)
-      * [1.2 Purpose](#12Purpose)
+      * [1.2 Purpose](#12purpose)
    * [2. Legal Disclaimer](#2-legal-disclaimer)
       * [2.1 Disclaimer](#11audience)
    * [3. ARKeth Token & Platform Project Summery](#3-arketh-token--platform-project-summery)
