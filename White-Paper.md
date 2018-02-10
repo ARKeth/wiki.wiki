@@ -22,7 +22,7 @@ Table of Contents
       * [2.1 Disclaimer](#11audience)
    * [3. ARKeth Token & Platform Project Summery](#3-arketh-token--platform-project-summery)
       * [3.1 Overview of the ARKeth Token & Platform Project](#31overview-of-the-arketh-token--platform-project)
-      * [3.2 The AI System](#32theaisystem)
+      * [3.2 The AI System](#32the-ai-system-overview)
    * [4. What is the ARketh TOKEN](#4-what-is-the-arketh-token)
       * [4.1 The ARKeth Token](#41the-arketh-token)
    * [5. Blockchain Ecosystem](#5-blockchain-ecosystem)
@@ -123,8 +123,9 @@ video ads and banner ads in social platforms. ARKeth also creates a new gaming p
 to turn advertising campaigns into feverish social click games allowing advertises to make a selection random or
 selecting the Nth user clicking on the ad for higher payouts.
 
-The AI system along with the Blockchain tracks the click usage data anonymously to predict ad trends for
-the advertisers.
+## 3.2	The AI System Overview 
+The AI system mines the Blockchain to track the click usage data anonymously to predict ad trends for
+the advertisers. Using open source libraries such as deeplearnjs and others we are building a deep machine learning system to mine the blockchain and find non-obvious relationships to provide state of art cutting edge technology to advertisers.
 
 In addition, future markets that can become available include video platform such as Netflicks and Hulu.
 Radio and analog markets can also be part of this trend when the technology becomes available.
