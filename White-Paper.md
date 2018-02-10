@@ -14,9 +14,8 @@ ARKeth TOKEN & PROJECT PAPER
 Table of Contents
 =================
 
-
-   * [1. About This Document](#1.-about-this-document)
    * [Table of Contents](#table-of-contents)
+   * [1. About This Document](#-1.)
    * [2. Legal Disclaimer](#2.-about-this-document)
       * [2.1 Disclaimer](#2.1-audience)
    * [3. ARKeth Token & Platform Project Summery](#3.-arketh-token-&-platform-project-summery)
