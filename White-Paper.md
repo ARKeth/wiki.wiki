@@ -124,7 +124,7 @@ to turn advertising campaigns into feverish social click games allowing advertis
 selecting the Nth user clicking on the ad for higher payouts.
 
 ## 3.2	The AI System Overview 
-The AI system mines the Blockchain to track the click usage data anonymously to predict ad trends for
+The AI system mines the Blockchain to track the click usage data anonymously and predict ad trends for
 the advertisers. Using open source libraries such as deeplearnjs and others we are building a deep machine learning system to mine the blockchain and find non-obvious relationships to provide state of art cutting edge technology to advertisers.
 
 In addition, future markets that can become available include video platform such as Netflicks and Hulu.
