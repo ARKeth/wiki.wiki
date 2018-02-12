@@ -118,10 +118,11 @@ The platform will use Blockchain, AI and Smart Contracts to place and track ads 
 participants a small amount of ARKeth token micropayment for participating in clicking the ads or
 watching the ads in videos and trading the ARKeth tokens for value.
 
-The main differentiation of the ARKeth platform is it pays the community of users back for enduring
-video ads and banner ads in social platforms. ARKeth also creates a new gaming platform on the Ethereum rails
-to turn advertising campaigns into feverish social click games allowing advertises to make a selection random or
-selecting the Nth user clicking on the ad for higher payouts.
+The main Differentiators of the ARKeth platform are:
+* The ARKeth platform provides a Deep learning AI to learn about how users groups and trends are forming in local and international ad markets. 
+* It pays the community of users back for enduring video ads and banner ads in social platforms. 
+* The Advertisers get a large base of users wanting to click on ads and find ester egg ads that pay more per click and play the games and watch video ads. 
+* The ARKeth platform creates a new gaming platform on the Ethereum rails to turn advertising campaigns into feverish social click games allowing advertises to make a selection random or selecting the Nth user clicking on the ad for higher payouts.
 
 ## 3.2	The AI System Overview 
 The AI system mines the Blockchain to track the click usage data anonymously and predict ad trends for
