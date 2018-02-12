@@ -115,11 +115,11 @@ We designed ARKeth to be the premier social ad platform that pays users for thei
 Game Theory Applied: creating a new gaming ad platform to turn ad campaign's into feverish games allowing advertises to make random or the Nth user clicks on the ad for higher payouts. 
 
 The platform will use Blockchain, AI and Smart Contracts to place and track ads on social platforms and pay
-participants a small amount of token in ARKeth Cryptocurrency for participating in clicking the ads or
-watching the ads in videos and trading the ARK tokens for value.
+participants a small amount of ARKeth token micropayment for participating in clicking the ads or
+watching the ads in videos and trading the ARKeth tokens for value.
 
 The main differentiation of the ARKeth platform is it pays the community of users back for enduring
-video ads and banner ads in social platforms. ARKeth also creates a new gaming platform on the Ethereum railes
+video ads and banner ads in social platforms. ARKeth also creates a new gaming platform on the Ethereum rails
 to turn advertising campaigns into feverish social click games allowing advertises to make a selection random or
 selecting the Nth user clicking on the ad for higher payouts.
 
