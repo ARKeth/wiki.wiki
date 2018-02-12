@@ -102,10 +102,10 @@ prevail.
 
 # 3 ARKeth Token & Platform Project Summery
 ## 3.1	Overview of the ARKeth Token & Platform Project
-The ARKeth Project name was inspired by of a great sci-fi hero character in The
+The ARKeth name was inspired by a great sci-fi hero character in The
 Steel Remains novel written by Richard K. Morgan. 
 
-**The ARKeth Ad Project came into existence because of these specific issue:**
+**The ARKeth Ad Project came into existence to deal with these key issues:**
 * Social platforms exploit users usually by forcing them to watch video ads on YouTube, scroll through ads in our social sites including Facebook, Twitter and accidentally clicking on web ads they are not interested in. 
 * Our Attention and behavior of watching ads or scrolling through long ads on social platforms remain unrewarded.
 * User's attention is one of our most important & valuable assets and they are not getting anything in return for it. 
@@ -139,7 +139,7 @@ clicking on the ads and offers AI predictive analysis to advertisers. Creating a
 2. The Users win by clicking on the ads they get paid.
 3. The Advertisers win by getting more out of the platform with more clicks, conversion
 and track-ability for their ads.
-4. The ARKeth team wins by inventing such a cool innovative technology.
+4. The ARKeth team wins by inovating such a cool innovative technology.
 5. The Community of Investors win as they trade the token for value.
 6. There is also a community of Ethereum minors that also win, they manage the energy to compute the transactions of Smart Contracts in the system.
 
