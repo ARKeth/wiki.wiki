@@ -132,9 +132,9 @@ Radio and analog markets can also be part of this trend when the technology beco
 
 # 4 What is the ARketh TOKEN
 ## 4.1	The ARKeth Token
-The ARKeth token is a cryptocurrency that runs on the Ethereum platform and an Ad systems pays both the
+The ARKeth token is a ERC-20 Token that runs on the Ethereum platform and an Ad systems pays both the
 advertising platforms such as Google and Facebook with two key differences it also pays the users
-clicking on the ads and offers AI predictive analysis to advertisers. Creating a Win 5X situation for the digital economy.
+clicking on the ads and offers AI predictive analysis to advertisers. Creating a Win 6X situation for the digital ad economy.
 1. The Platform Owners win by hosting the ads and getting paid.
 2. The Users win by clicking on the ads they get paid.
 3. The Advertisers win by getting more out of the platform with more clicks, conversion
@@ -152,7 +152,7 @@ regulations, to tangible technology roll-outs Blockchain is an innovation & disr
 # 6 ARketh Transaction Process
 ## 6.1 Transaction Process Overview
 The ARketh transaction Process works by using smart contract to exchange value. A user of the platform
-can initiate a transaction in 4 ways after creating a ARKeth wallet.
+can initiate a transaction in 4 ways after creating an ARKeth wallet.
 1. Investing through exchanges such as Binance normal Binance transaction apply.
 2. Visiting a social site and clicking an ad creates a contract from the Advertiser to the user's
 wallet.
