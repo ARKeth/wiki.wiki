@@ -4,7 +4,7 @@
 ### Social Advertising Democratized & Globally Monetized
 
 
-[ARKeth web site](https://www.ARketh.Com).
+Visit the [ARKeth web site](https://www.ARketh.Com).
 
 
 ARKeth TOKEN & PROJECT PAPER
@@ -20,15 +20,15 @@ Table of Contents
       * [1.2 Purpose](#12purpose)
    * [2. Legal Disclaimer](#2-legal-disclaimer)
       * [2.1 Disclaimer](#11audience)
-   * [3. ARKeth Token & Platform Project Summery](#3-arketh-token--platform-project-summery)
+   * [3. ARKeth Token & Platform Project Summary](#3-arketh-token--platform-project-summary)
       * [3.1 Overview of the ARKeth Token & Platform Project](#31overview-of-the-arketh-token--platform-project)
       * [3.2 The AI System](#32the-ai-system-overview)
-   * [4. What is the ARketh TOKEN](#4-what-is-the-arketh-token)
+   * [4. What is the ARKeth TOKEN](#4-what-is-the-arketh-token)
       * [4.1 The ARKeth Token](#41the-arketh-token)
    * [5. Blockchain Ecosystem](#5-blockchain-ecosystem)
       * [5.1 The ARKeth Token](#41the-arketh-token)
-   * [6. ARketh transaction Process](#6-arketh-transaction-process)
-      * [6.1 ARketh transaction Process](#61-transaction-process-overview)
+   * [6. ARKeth transaction Process](#6-arketh-transaction-process)
+      * [6.1 ARKeth transaction Process](#61-transaction-process-overview)
    * [7. History of ICO's Process](#7-history-of-icos)
       * [7.1 CO History Overview](#71ico-history-overview)
    * [8. How ARKeth Tokens Work](#8-how-arketh-tokens-work)
@@ -55,127 +55,91 @@ Table of Contents
 # 1. About This Document
 ## 1.1	Audience
 
-This document is written for anyone unfamiliar with the current ARKeth Token and software project or
+This document is written to familiarize users with the current ARKeth Token and software project, or
 other lines of ARKeth products.
 
 ## 1.2	Purpose
-The purpose is to give insight in to what the ARKeth project is and provide valuation of the company.
-This is still in it's very early stage of development and provides a good high level concepts as well as answer
-some of the question a perspective participant can use if they interested in investing or participating in
-this project.
+This white paper provides insight into the ARKeth project and provides valuation of the company. The ARKeth project is in the early stage of development, and provides a good overview of high level concepts and also answers some questions that prospective participants may have when interested in investing or participating in the ARKeth project.
 
 # 2. Legal Disclaimer
 ## 2.1	Disclaimer
 The purpose of this document is to present the ARKeth project & token technology to potential token holders in connection
-with the forthcoming proposed ICO. The information set forth below may not be exhaustive and does
-not imply any elements of a contractual relationship. Its sole purpose is to provide relevant and
-reasonable information to potential token holders and stake holder in order for them to determine
-whether to undertake a thorough analysis of the company with the intent of acquiring ARKeth Tokens, participating in the ARKeth project or using the ARKeth platform.
+with the forthcoming proposed ICO. The information set forth below may not be exhaustive and does not imply any elements of a contractual relationship. Its sole purpose is to provide relevant and reasonable information to potential token holders and stake holder in order for them to determine whether to undertake a thorough analysis of the company with the intent of acquiring ARKeth Tokens, participating in the ARKeth project or using the ARKeth platform.
 
-Nothing in this document shall be deemed to constitute a prospectus of any sort or a solicitation for
-investment, nor does it in any way pertain to an offering or a solicitation of an offer to buy any securities
-in any jurisdiction. This document is not composed in accordance with, and is not subject to, laws or
-regulations of any jurisdiction, which are designed to protect investors.
-The ARKeth token is not a digital currency, security, commodity, or any other kind of financial
-instrument and has not been registered under the Securities Act, the securities laws of any state of the
-United States or the securities laws of any other country, including the securities laws of any jurisdiction
-in which a potential token holder is a resident.
+Nothing in this document shall be deemed to constitute a prospectus of any sort or a solicitation for investment, nor does it in any way pertain to an offering or a solicitation of an offer to buy any securities in any jurisdiction. This document is not composed in accordance with, and is not subject to, laws or regulations of any jurisdiction, which are designed to protect investors. The ARKeth token is not a digital currency, security, commodity, or any other kind of financial instrument and has not been registered under the Securities Act, the securities laws of any state of the United States or the securities laws of any other country, including the securities laws of any jurisdiction in which a potential token holder is a resident.
 
-The ARK token cannot be used for any purposes other than what is described and as provided in this
-White Paper, including but not limited to, any investment, speculative or other financial purposes. ARK
-Token confers no other rights in any form, including but not limited to any ownership, distribution
-(including, but not limited to, profit), redemption, liquidation, property (including all forms of
-intellectual property), or other financial or legal rights, other than those specifically set forth below.
+The ARK token cannot be used for any purposes other than what is described and as provided in this White Paper, including but not limited to, any investment, speculative or other financial purposes. ARK Token confers no other rights in any form, including but not limited to any ownership, distribution (including, but not limited to, profit), redemption, liquidation, property (including all forms of intellectual property), or other financial or legal rights, other than those specifically set forth below.
 
-Certain statements, estimates and financial information contained herein constitute forward-looking
-statements or information. Such forward-looking statements or information involves known and
-unknown risks and uncertainties, which may cause actual events or results to differ materially from the
-estimates or the results implied or expressed in such forward-looking statements.
-This English language White Paper is the primary official source of information about the ARK token. The
-information contained herein may from time to time be translated into other languages or used in the
-course of written or verbal communications with existing and prospective customers, partners etc. In
-the course of such translation or communication some of the information contained herein may be lost,
-corrupted, or misrepresented. The accuracy of such alternative communications cannot be guaranteed.
-In the event of any conflicts or inconsistencies between such translations and communications and this
-official English language White Paper, the provisions of this English language original document shall
-prevail.
+Certain statements, estimates and financial information contained herein constitute forward-looking statements or information. Such forward-looking statements or information involves known and unknown risks and uncertainties, which may cause actual events or results to differ materially from the estimates or the results implied or expressed in such forward-looking statements. This English language White Paper is the primary official source of information about the ARK token. The information contained herein may from time to time be translated into other languages or used in the course of written or verbal communications with existing and prospective customers, partners etc. In the course of such translation or communication some of the information contained herein may be lost, corrupted, or misrepresented. The accuracy of such alternative communications cannot be guaranteed. In the event of any conflicts or inconsistencies between such translations and communications and this official English language White Paper, the provisions of this English language original document shall prevail.
 
-# 3 ARKeth Token & Platform Project Summery
+# 3 ARKeth Token & Platform Project Summary
 ## 3.1	Overview of the ARKeth Token & Platform Project
-The ARKeth name was inspired by a great sci-fi hero character in The
-Steel Remains novel written by Richard K. Morgan. 
+The ARKeth name was inspired by a great sci-fi hero character in *The Steel Remains* novel, written by Richard K. Morgan. 
 
-**The ARKeth Ad Project came into existence to deal with these key issues:**
-* Social platforms exploit users usually by forcing them to watch video ads on YouTube, scroll through ads in our social sites including Facebook, Twitter and accidentally clicking on web ads they are not interested in. 
-* Our Attention and behavior of watching ads or scrolling through long ads on social platforms remain unrewarded.
-* User's attention is one of our most important & valuable assets and they are not getting anything in return for it. 
+**The ARKeth Ad Project came into existence to address the following key issues:**
+* Social platforms exploit users, forcing them to watch video ads on YouTube, to scroll through ads in our social media sites such as Facebook and Twitter, where they often accidentally click on web ads they are not interested in seeing. 
+* Our attention and behavior, while watching ads or scrolling through long ads on social platforms, remain unrewarded.
+* Users' attention is one of our most important and valuable assets; users are not getting any value in return for bestowing their attention on advertisers. 
 
-We designed ARKeth to be the premier social ad platform that pays users for their attention as well as for clicking on ads and providing AI analytics for the advertisers. The platform tracks the click usage data anonymously through the distributed ARKeth platform to predict ad trends for the advertisers. 
+We designed ARKeth to be the premier social ad platform that pays users for attention, for clicking on ads, and for providing the underlying AI analytics that advertisers crave. The platform tracks click-usage data anonymously through the distributed ARKeth platform, enabling the prediction of ad trends for advertisers. 
 
-Game Theory Applied: creating a new gaming ad platform to turn ad campaign's into feverish games allowing advertises to make random or the Nth user clicks on the ad for higher payouts. 
+Game Theory Applied: ARKeth is creating a new gaming ad platform that turns ad campaigns into feverish gaming experiences, allowing advertises to make random or Nth-user click rewards on an ad, resulting higher engagement rates and better payouts. 
 
-The platform will use Blockchain, AI and Smart Contracts to place and track ads on social platforms and pay
-participants a small amount of ARKeth token micropayment for participating in clicking the ads or
-watching the ads in videos and trading the ARKeth tokens for value.
+The platform will use Blockchain, AI, and Smart Contracts to place and track ads on social media platforms, and will pay participants a small amount of ARKeth token micropayment for participating in clicking the ads or watching the ads in videos, and trading the ARKeth tokens for value.
 
-The main Differentiators of the ARKeth platform are:
-* The ARKeth platform provides a Deep learning AI to learn about how users groups and trends are forming in local and international ad markets. 
-* It pays the community of users back for enduring video ads and banner ads in social platforms. 
-* The Advertisers get a large base of users wanting to click on ads and find ester egg ads that pay more per click and play the games and watch video ads. 
-* The ARKeth platform creates a new gaming platform on the Ethereum rails to turn advertising campaigns into feverish social click games allowing advertises to make a selection random or selecting the Nth user clicking on the ad for higher payouts.
+The primary differentiators of the ARKeth platform are the following:
+
+* The ARKeth platform provides a Deep learning AI to learn how users, groups, and trends are forming in local and international ad markets. 
+* It pays the community of users for enduring video ads and banner ads in social platforms. 
+* The advertisers get an expansive base of engaged users who *want* to click on ads, to find Easter egg ads that pay more per click, and to play the games and watch video ads. 
+* The ARKeth platform creates a new gaming platform on the Ethereum rails to turn advertising campaigns into feverish social click games, allowing advertises to make a random selection or an Nth-user ad click selection for higher payouts.
 
 ## 3.2	The AI System Overview 
-The AI system mines the Blockchain to track the click usage data anonymously and predict ad trends for
-the advertisers. Using open source libraries such as deeplearnjs and others we are building a deep machine learning system to mine the blockchain and find non-obvious relationships to provide state of art cutting edge technology to advertisers.
+The AI system mines the Blockchain to track click usage data anonymously and predict ad trends for advertisers. Using open source libraries, such as *deeplearnjs* and others, we are building a deep machine learning system to mine the Blockchain and find non-obvious relationships that will provide state-of-the-art, cutting edge technology to advertisers.
 
-In addition, future markets that can become available include video platform such as Netflicks and Hulu.
-Radio and analog markets can also be part of this trend when the technology becomes available.
+In addition, future markets exist that can become available on the ARKeth platform, including video platform such as Netflicks and Hulu. Radio and analog markets can also be part of this trend as the technology becomes available.
 
-# 4 What is the ARketh TOKEN
+# 4 What is the ARKeth TOKEN
 ## 4.1	The ARKeth Token
-The ARKeth token is a ERC-20 Token that runs on the Ethereum platform and an Ad systems pays both the
-advertising platforms such as Google and Facebook with two key differences it also pays the users
-clicking on the ads and offers AI predictive analysis to advertisers. Creating a Win 6X situation for the digital ad economy.
-1. The Platform Owners win by hosting the ads and getting paid.
-2. The Users win by clicking on the ads they get paid.
-3. The Advertisers win by getting more out of the platform with more clicks, conversion
-and track-ability for their ads.
-4. The ARKeth team wins by inovating such a cool innovative technology.
-5. The Community of Investors win as they trade the token for value.
-6. There is also a community of Ethereum minors that also win, they manage the energy to compute the transactions of Smart Contracts in the system.
+The ARKeth token is a **ERC-20 Token** that runs on the Ethereum platform, and an Ad system pays both the advertising platforms (such as Google and Facebook) with two key differences: it also pays the users who are clicking on the ads; and it offers AI predictive analysis to advertisers. This creative and innovative approach creates a 6x win situation for the digital ad economy:
+
+1. The **Platform Owners** win by hosting the ads and getting paid.
+2. The **users** win by clicking on the ads they get paid.
+3. The **advertisers** win by getting more out of using the ARKeth platform by getting more clicks, better conversion, and more intelligent trackability for their ads.
+4. The **ARKeth team** wins by innovating such a cool and future-looking technology.
+5. The **Community of Investors** wins as they trade the token for value.
+6. There is also a community of Ethereum miners who also win, as they manage the energy to compute the transactions of Smart Contracts in the system.
 
 # 5 Blockchain Ecosystem
 ## 5.1 Ecosystem overview
-Credit card encryption chips fundamentally altered our perceptions of financial security-and according
-to the MIT Enterprise forum, Blockchain technology has the potential to do the same. From funding and
-regulations, to tangible technology roll-outs Blockchain is an innovation & disruptive technology led by innovators, thought leaders, researchers, and business luminaries. The next frontier of Finance, Currencies, Distributed application, Trading platforms, culture and art will be disturbed by the Blockchain technology.
+Credit card encryption chips fundamentally altered our perceptions of financial security, and according to the MIT Enterprise forum, Blockchain technology has the potential to do the same. From funding and regulations, to tangible technology roll-outs, Blockchain is an innovation and disruptive technology led by innovators, thought leaders, researchers, and business luminaries. The next frontier of Finance, Currencies, Distributed applications, Trading platforms, culture and art will be disturbed by the Blockchain technology.
 
 # 6 ARketh Transaction Process
 ## 6.1 Transaction Process Overview
-The ARketh transaction Process works by using smart contract to exchange value. A user of the platform
-can initiate a transaction in 4 ways after creating an ARKeth wallet.
-1. Investing through exchanges such as Binance normal Binance transaction apply.
+The ARKeth transaction Process works by using a smart contract to exchange value. A user of the platform can initiate a transaction in four ways after creating an ARKeth wallet:
+
+1. Investing through exchanges such as Binance, normal Binance transactions apply.
 2. Visiting a social site and clicking an ad creates a contract from the Advertiser to the user's
 wallet.
-3. Watching a video add to completion creates a contract from the Advertiser to the user's wallet.
-4. Buy and ad through the ARK platform to place on a Social media site. Contract are created to pay
+3. Watching a video ad to completion creates a contract from the Advertiser to the user's wallet.
+4. Buy and ad through the ARKeth platform to place on a social media site. Contracts are created to pay
 the social platform and the users.
 
-# 7 History of ICO's 
+# 7 History of ICOs 
 ## 7.1	ICO History Overview
-* In 2017 – The era of the ICO’s began. 
-* Millions of dollars have been invested into projects with the promise of new disruptive technologies, and quick aggressive profits. Some were the real thing, most were not. It was at this time that the ARKeth team started looking for a solution to create an ad platform that pays users back using the Blockchain and Machine Learning.  
-* Welcome to the ARKeth platform we have the synergy to succeed. With partners and members joining everyday and markets responding to these trends, including AI and Blockchain technology faster than ever before in history. 
-* In 2018 start the journey with ARKeth a Blockchain company.
+* In 2017 – The era of the ICOs began. 
+* Millions of dollars have been invested into projects with the promise of new disruptive technologies, and quick aggressive profits. Some were the real thing, but most were not. It was during this time when the ARKeth team started looking for a solution to create an ad platform that pays users back, using the Blockchain and Machine Learning.  
+* Welcome to the ARKeth platform - we have the synergy to succeed. Partners and members are joining every day and markets are responding to these trends, including AI and Blockchain technology, faster than ever before in history. 
+* In 2018 start the journey with **ARKeth** - a Blockchain company.
 
 # 8 How ARKeth Tokens Work
 ## 8.1	ARKTokens in the System
-How ARKeth Tokens Works in 4 ways after creating a ARKeth wallet.
-1. Investing through exchanges such as Binance normal Binance transaction apply.
-2. Buy and ad through the ARK platform to place on a Social media site.
-3. Visiting a social site and clicking an ad creates a contract from the Advertiser to the user's
+Here is how ARKeth Tokens work, in four ways, after creating a ARKeth wallet:
+1. Investing through exchanges such as Binance - normal Binance transactions apply.
+2. Buy and ad through the ARKeth platform, for placement on a social media site.
+3. Visiting a social site and clicking an ad creates a contract between the advertiser to the user's
 wallet.
-4. Watching a video add to completion creates a contract from the Advertiser to the user's wallet.
+4. Watching a video add to completion creates a contract between the advertiser to the user's wallet.
 
 # 9 ARKeth Token Architecture
 ## 9.1	Architecture HLSD Overview
@@ -183,9 +147,7 @@ wallet.
 
 # 10 Token Pricing At ICO
 ## 10.1	Pricing Overview
-* ARK Tokens will be priced at $0.05 each. Discounts will be applied towards the purchase of pre-sale
-ARKeth Tokens on the ARKethToken.com platform (ETH, BTC, and BCH will be the first ones
-to exchange).
+* ARKeth Tokens will be priced at $0.05 each. Discounts will be applied toward the purchase of pre-sale ARKeth Tokens on the ARKethToken.com platform (ETH, BTC, and BCH will be the first tokens to exchange).
 * The ARKeth Platform and Token (Trading Symbol TBD) will be a state of the art advertising platform that pays users
 ARKeth Tokens fractions for ad clicks and provide bleeding edge AI deep learning to provide predictive
 analysis to advertises.
