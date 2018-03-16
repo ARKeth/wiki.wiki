@@ -29,7 +29,7 @@ Table of Contents
       * [5.1 The ARKeth Token](#41the-arketh-token)
    * [6. ARKeth transaction Process](#6-arketh-transaction-process)
       * [6.1 ARKeth transaction Process](#61-transaction-process-overview)
-   * [7. History of ICO's Process](#7-history-of-icos)
+   * [7. History of ICOs Process](#7-history-of-icos)
       * [7.1 CO History Overview](#71ico-history-overview)
    * [8. How ARKeth Tokens Work](#8-how-arketh-tokens-work)
       * [8.1 ARKTokens in the System](#81arktokens-in-the-system)
@@ -246,8 +246,8 @@ Road Map
 * **ARKeth** is an exciting new technology for the future.
 * **Gaming theory** models for Advertisers.
 * **ARKeth Token Investment** platform on Binance and other exchanges.
-* *AI Deep Learning**, analyzing click data and doing predictive analysis for advertising.
-* *Video ads** on online video platforms such as Netflicks and Hulu.
+* **AI Deep Learning**, analyzing click data and doing predictive analysis for advertising.
+* **Video ads** on online video platforms such as Netflicks and Hulu.
 * **Scope** -  The main differentiation of the ARKeth platform is that it pays the community of users back for enduring video ads and ads in social platforms. Create a new gaming platform to turn ad comping into feverish games, allowing advertises to make random or Nth-user clicking on the ad for higher payouts.
 * **New vs. Existing Market** -  This is a new market that has no market leaders at the moment.
 
